@@ -10,6 +10,8 @@ Transport: Streamable HTTP. Authentication: none. Page with step-by-step setup: 
 
 ## What it looks like
 
+![Rankmetr MCP page: AI ranking of dental clinics in Tbilisi returned by get_ai_ranking](docs/mcp-ai-ranking.png)
+
 > **You:** Does nytimes.com let AI search crawlers in?
 
 ```
