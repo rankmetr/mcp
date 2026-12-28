@@ -1,6 +1,6 @@
 ---
 name: ai-visibility-check
-description: Check whether AI assistants (ChatGPT, Claude, Gemini, Perplexity) can open, read and cite a website, see which companies AI recommends in a city, and list what to fix. Use when the user asks about AI visibility, AI search, GEO, AEO, LLM SEO, llms.txt, or why ChatGPT does not mention their site or business.
+description: Check whether AI assistants (ChatGPT, Claude, Gemini, Perplexity) can open, read and cite a website, and list what to fix. Use when the user asks about AI visibility, AI search, GEO, AEO, LLM SEO, llms.txt, or why ChatGPT does not mention their site or business.
 ---
 
 # AI visibility check
@@ -13,7 +13,6 @@ Finds out whether AI assistants can open, read and cite a website, and what to f
 2. Run `check_ai_readiness` on the homepage and on one page that should bring customers (product, service, pricing or article).
 3. Run `check_robots` for the domain. If a crawler is closed, find out which rule closes it.
 4. Run `validate_schema` on the same pages.
-5. If the user names a local business in a covered city, run `get_ai_ranking` for its niche and city. Use `list_ai_rankings` when unsure what is covered.
 
 ## How to read results
 

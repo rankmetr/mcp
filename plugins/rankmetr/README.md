@@ -1,6 +1,6 @@
 # Rankmetr: AI visibility and SEO checks
 
-Ask Claude about any public website and get a live check instead of an answer from memory. The plugin adds the Rankmetr MCP server with nine read-only tools and four skills. It is free and needs no account or API key.
+Ask Claude about any public website and get a live check instead of an answer from memory. The plugin adds the Rankmetr MCP server with seven read-only tools and four skills. It is free and needs no account or API key.
 
 ## Install
 
@@ -22,11 +22,11 @@ Ask Claude about any public website and get a live check instead of an answer fr
 - Can ChatGPT and Claude read my homepage? Fix what blocks them.
 - Block AI training crawlers in robots.txt, but stay visible in AI search.
 - Audit this page before we publish it and list only what I need to change.
-- Which dental clinics in Tbilisi do AI assistants name most often?
+- Is the schema markup on my product page valid?
 
 ## What it connects to
 
-One remote MCP server, `https://api.rankmetr.com/mcp`, run by Rankmetr. It receives the website address, or the niche and city, that Claude passes to a tool. It does not receive your conversation or your files. The plugin has no hooks and runs no scripts on your computer. [Privacy policy](https://rankmetr.com/privacy).
+One remote MCP server, `https://api.rankmetr.com/mcp`, run by Rankmetr. It receives the website address that Claude passes to a tool. It does not receive your conversation or your files. The plugin has no hooks and runs no scripts on your computer. [Privacy policy](https://rankmetr.com/privacy).
 
 New checks are limited to 100 a day from one network. Results describe one page or one domain, not the whole site.
 

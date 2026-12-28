@@ -1,6 +1,6 @@
 # Rankmetr MCP server
 
-Check any website for AI visibility and SEO from Claude, ChatGPT, Cursor, VS Code or your own agent. Nine read-only tools, no account, no API key.
+Check any website for AI visibility and SEO from Claude, ChatGPT, Cursor, VS Code or your own agent. Seven read-only tools, no account, no API key.
 
 ```
 https://api.rankmetr.com/mcp
@@ -9,8 +9,6 @@ https://api.rankmetr.com/mcp
 Transport: Streamable HTTP. Authentication: none. Page with step-by-step setup: [rankmetr.com/mcp](https://rankmetr.com/mcp?utm_source=github&utm_medium=readme&utm_campaign=mcp).
 
 ## What it looks like
-
-![Rankmetr MCP page: AI ranking of dental clinics in Tbilisi returned by get_ai_ranking](docs/mcp-ai-ranking.png)
 
 > **You:** Does nytimes.com let AI search crawlers in?
 
@@ -93,8 +91,6 @@ console.log(result.structuredContent);
 | `check_links` | `url` | Broken links, server errors and redirects on one page |
 | `get_domain_authority` | `domain` | Rankmetr score from 0 to 100 based on Common Crawl, and the place in the Tranco list |
 | `detect_technology` | `domain` | CMS, frameworks, hosting, analytics and ad tags |
-| `get_ai_ranking` | `niche`, `city`, `language` (optional) | Companies that ChatGPT, Gemini, Perplexity and Google AI name most often for a local niche |
-| `list_ai_rankings` | `niche`, `city`, `language` (all optional) | Published rankings |
 
 Every tool is read-only. Results come as text and as `structuredContent` with an output schema.
 
@@ -116,7 +112,7 @@ The skills work in Claude Code, Codex, Cursor and other agents that read `SKILL.
 - Can ChatGPT and Claude read my homepage? Fix what blocks them.
 - Compare robots.txt rules for AI crawlers on our site and these three competitors.
 - Audit this page before we publish it and list only what I need to change.
-- Which dental clinics in Tbilisi do AI assistants name most often?
+- Is the schema markup on my product page valid?
 - What is this website built with?
 
 ## Call it without an MCP client
@@ -142,9 +138,8 @@ There is also a shared daily limit for all users. Limits reset at 00:00 UTC. AI 
 
 ## Data
 
-We receive the website address, or the niche and city, that your assistant passes to a tool. We do not receive your conversation. Check results are kept for up to a day, daily call counts with a one-way hash of the network address for up to 120 days. [Privacy policy](https://rankmetr.com/privacy).
+We receive the website address that your assistant passes to a tool. We do not receive your conversation. Check results are kept for up to a day, daily call counts with a one-way hash of the network address for up to 120 days. [Privacy policy](https://rankmetr.com/privacy).
 
-AI rankings show how often assistants name a company in answers to a fixed set of questions. They are not a rating of quality. [Method](https://rankmetr.com/ai-rankings/methodology).
 
 ## Support
 
