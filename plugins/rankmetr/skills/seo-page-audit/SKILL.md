@@ -1,6 +1,6 @@
 ---
 name: seo-page-audit
-description: Audit the on-page SEO of a live web page and fix it in code: title, meta description, H1 and headings, canonical, hreflang, noindex, viewport, image alt text, Open Graph, structured data and broken links. Use when the user asks for an SEO audit or SEO check of a page, wants to check a page before or after publishing, or asks why a page is not indexed.
+description: Audit the on-page SEO of a live web page and fix it in code, including title, meta description, H1 and headings, canonical, hreflang, noindex, viewport, image alt text, Open Graph, structured data and broken links. Use when the user asks for an SEO audit or SEO check of a page, wants to check a page before or after publishing, or asks why a page is not indexed.
 ---
 
 # On-page SEO audit
