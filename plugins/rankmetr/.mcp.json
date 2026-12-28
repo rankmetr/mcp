@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "rankmetr": { "type": "http", "url": "https://api.rankmetr.com/mcp" }
+  }
+}

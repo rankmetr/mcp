@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rankmetr/mcp",
+  "title": "Rankmetr",
+  "description": "AI visibility and SEO checks: AI crawler access, page audit, schema, links, AI rankings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rankmetr.com/mcp",
+  "remotes": [{ "type": "streamable-http", "url": "https://api.rankmetr.com/mcp" }]
+}

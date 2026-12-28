@@ -1,0 +1,9 @@
+{
+  "name": "rankmetr",
+  "version": "1.0.0",
+  "description": "Checks whether AI assistants can read a website and what to fix. Adds the Rankmetr MCP server and the ai-visibility-check skill.",
+  "author": { "name": "Rankmetr", "email": "hello@rankmetr.com", "url": "https://rankmetr.com" },
+  "homepage": "https://rankmetr.com/mcp",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "ai-visibility", "robots-txt", "schema-org", "llms"]
+}

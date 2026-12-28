@@ -1,0 +1,12 @@
+{
+  "name": "rankmetr",
+  "description": "AI visibility and SEO checks for websites",
+  "owner": { "name": "Rankmetr", "email": "hello@rankmetr.com" },
+  "plugins": [
+    {
+      "name": "rankmetr",
+      "source": "./plugins/rankmetr",
+      "description": "Checks whether AI assistants can read a website and what to fix. Adds the Rankmetr MCP server and the ai-visibility-check skill."
+    }
+  ]
+}
