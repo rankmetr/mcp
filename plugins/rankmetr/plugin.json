@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rankmetr",
+  "version": "1.1.0",
+  "description": "Checks whether AI assistants can read a website, audits on-page SEO, robots.txt and schema markup, and shows which companies AI recommends. Free, no account.",
+  "author": {
+    "name": "Rankmetr",
+    "email": "hello@rankmetr.com",
+    "url": "https://rankmetr.com"
+  },
+  "homepage": "https://rankmetr.com/mcp",
+  "repository": "https://github.com/rankmetr/mcp",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "ai-visibility",
+    "ai-search",
+    "robots-txt",
+    "ai-crawlers",
+    "schema-markup",
+    "seo-audit",
+    "llms-txt"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Rankmetr",
+        "shortDescription": "AI visibility and SEO checks",
+        "longDescription": "Ask about any public website in plain words and get a live check: can AI assistants open and read it, what robots.txt allows to AI crawlers, on-page SEO, schema.org markup, broken links, technology and domain authority. Rankmetr also shows which local companies ChatGPT, Gemini and Google AI name most often in a niche and city. Read-only, free, no account.",
+        "developerName": "Rankmetr",
+        "category": "Marketing",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://rankmetr.com/mcp",
+        "supportURL": "https://github.com/rankmetr/mcp/issues",
+        "privacyPolicyURL": "https://rankmetr.com/privacy",
+        "termsOfServiceURL": "https://rankmetr.com/terms",
+        "defaultPrompt": [
+          "Can ChatGPT and Claude read my website?",
+          "Audit the SEO of this page",
+          "Which dental clinics in Tbilisi does AI recommend?"
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,11 +1,11 @@
 ---
 name: ai-visibility-check
-description: Check whether AI assistants (ChatGPT, Claude, Gemini, Perplexity) can open, read and cite a website, and list what to fix. Use when the user asks about AI visibility, GEO, AEO, AI crawlers, robots.txt for GPTBot or ClaudeBot, llms.txt, or why AI does not mention their site.
+description: Check whether AI assistants (ChatGPT, Claude, Gemini, Perplexity) can open, read and cite a website, see which companies AI recommends in a city, and list what to fix. Use when the user asks about AI visibility, AI search, GEO, AEO, LLM SEO, llms.txt, or why ChatGPT does not mention their site or business.
 ---
 
 # AI visibility check
 
-Uses the tools of the `rankmetr` MCP server. They only read public pages.
+Finds out whether AI assistants can open, read and cite a website, and what to fix.
 
 ## Steps
 
@@ -29,3 +29,20 @@ Uses the tools of the `rankmetr` MCP server. They only read public pages.
 Give a short list ordered by impact. For each item: what is wrong, on which page, the exact change to make. If the site's code is in the current project, offer to make the change, then run the same check again after deployment.
 
 Do not promise that a fix will make AI assistants recommend the site. These checks show whether they can read it.
+
+## Calling the checks
+
+Use the tools of the `rankmetr` MCP server (they may appear with a prefix, such as `mcp__rankmetr__check_ai_readiness`). They read public pages only and need no account or key.
+
+If the tools are not connected, ask the user to connect the server, or call it over HTTP:
+
+```bash
+# Claude Code
+claude mcp add --transport http rankmetr https://api.rankmetr.com/mcp
+
+# any shell, no connection needed
+curl -s https://api.rankmetr.com/mcp -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_ai_readiness","arguments":{"url":"https://example.com/"}}}'
+```
+
+The address of the page is sent to rankmetr.com, so do not pass private or staging addresses. If the service does not answer, say so and check by hand what you can.

@@ -1,9 +1,27 @@
 {
   "name": "rankmetr",
-  "version": "1.0.0",
-  "description": "Checks whether AI assistants can read a website and what to fix. Adds the Rankmetr MCP server and the ai-visibility-check skill.",
-  "author": { "name": "Rankmetr", "email": "hello@rankmetr.com", "url": "https://rankmetr.com" },
+  "displayName": "Rankmetr: AI visibility and SEO checks",
+  "version": "1.1.0",
+  "description": "Checks whether AI assistants can read a website, audits on-page SEO, robots.txt and schema markup, and shows which companies AI recommends. Free, no account.",
+  "author": {
+    "name": "Rankmetr",
+    "email": "hello@rankmetr.com",
+    "url": "https://rankmetr.com"
+  },
   "homepage": "https://rankmetr.com/mcp",
+  "repository": "https://github.com/rankmetr/mcp",
   "license": "MIT",
-  "keywords": ["seo", "geo", "ai-visibility", "robots-txt", "schema-org", "llms"]
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "ai-visibility",
+    "ai-search",
+    "robots-txt",
+    "ai-crawlers",
+    "schema-markup",
+    "seo-audit",
+    "llms-txt"
+  ],
+  "privacyPolicyUrl": "https://rankmetr.com/privacy"
 }

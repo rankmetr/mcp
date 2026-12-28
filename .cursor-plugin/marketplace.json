@@ -1,0 +1,14 @@
+{
+  "name": "rankmetr",
+  "owner": {
+    "name": "Rankmetr",
+    "email": "hello@rankmetr.com"
+  },
+  "plugins": [
+    {
+      "name": "rankmetr",
+      "source": "plugins/rankmetr",
+      "description": "Checks whether AI assistants can read a website, audits on-page SEO, robots.txt and schema markup, and shows which companies AI recommends. Free, no account."
+    }
+  ]
+}

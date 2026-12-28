@@ -1,0 +1,20 @@
+{
+  "name": "rankmetr",
+  "interface": {
+    "displayName": "Rankmetr"
+  },
+  "plugins": [
+    {
+      "name": "rankmetr",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rankmetr"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
+    }
+  ]
+}

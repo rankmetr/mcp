@@ -35,12 +35,20 @@ Part of a real answer from 28 December 2026.
 claude mcp add --transport http rankmetr https://api.rankmetr.com/mcp
 ```
 
-Or install the plugin, which adds the server and the `ai-visibility-check` skill:
+Or install the plugin, which adds the server and four skills:
 
 ```bash
 claude plugin marketplace add rankmetr/mcp
 claude plugin install rankmetr@rankmetr
 ```
+
+**Codex**
+
+```bash
+codex mcp add rankmetr --url https://api.rankmetr.com/mcp
+```
+
+Or add this repository as a plugin marketplace: `codex plugin marketplace add rankmetr/mcp`.
 
 **Cursor.** Add to `~/.cursor/mcp.json`:
 
@@ -90,6 +98,17 @@ Every tool is read-only. Results come as text and as `structuredContent` with an
 
 A check has four states: `ok`, `warn`, `fail` and `unknown`. `unknown` means the website gave no definite answer, for example because of bot protection. It is not a problem found on the site.
 
+## Skills
+
+The skills work in Claude Code, Codex, Cursor and other agents that read `SKILL.md`. Install only the skills with `npx skills add rankmetr/mcp`.
+
+| Skill | What it does |
+|---|---|
+| [`ai-visibility-check`](plugins/rankmetr/skills/ai-visibility-check/SKILL.md) | Whether AI assistants can open, read and cite a website, and what to fix |
+| [`robots-txt-ai-crawlers`](plugins/rankmetr/skills/robots-txt-ai-crawlers/SKILL.md) | Rules for GPTBot, ClaudeBot, PerplexityBot and other AI crawlers, with templates |
+| [`seo-page-audit`](plugins/rankmetr/skills/seo-page-audit/SKILL.md) | On-page SEO of a live page, fixed in your code |
+| [`schema-markup-check`](plugins/rankmetr/skills/schema-markup-check/SKILL.md) | Errors and gaps in schema.org JSON-LD |
+
 ## Prompts to try
 
 - Can ChatGPT and Claude read my homepage? Fix what blocks them.
@@ -97,6 +116,17 @@ A check has four states: `ok`, `warn`, `fail` and `unknown`. `unknown` means the
 - Audit this page before we publish it and list only what I need to change.
 - Which dental clinics in Tbilisi do AI assistants name most often?
 - What is this website built with?
+
+## Call it without an MCP client
+
+The server keeps no sessions, so one POST is enough:
+
+```bash
+curl -s https://api.rankmetr.com/mcp -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_robots","arguments":{"domain":"example.com"}}}'
+```
+
+Machine-readable description: [server card](https://api.rankmetr.com/mcp/server-card), [AI catalog](https://rankmetr.com/.well-known/ai-catalog.json). In the official MCP Registry the server is `com.rankmetr/ai-visibility-seo-audit`.
 
 ## Limits
 
